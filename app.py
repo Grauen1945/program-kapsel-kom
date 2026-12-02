@@ -2,9 +2,9 @@ import streamlit as st
 import numpy as np
 
 from storage import init_session_state, save_current_data
-from parser import parse_tfn
-from fmcdm_engine import jalankan_fmcdm
-from ui_components import (
+from tfn import parse_tfn
+from perhitunganfmcdm import jalankan_fmcdm
+from tampilan import (
     render_sidebar,
     render_input_kriteria,
     render_input_matriks,

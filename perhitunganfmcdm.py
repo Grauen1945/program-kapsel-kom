@@ -1,6 +1,6 @@
 import numpy as np
 import pandas as pd
-from parser import fmt_tfn_plain
+from tfn import fmt_tfn_plain
 
 
 def mu_F(A: np.ndarray, B: np.ndarray) -> float:

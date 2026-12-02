@@ -1,0 +1,27 @@
+{
+  "jml_alt": 3,
+  "jml_krit": 3,
+  "inputs": {
+    "krit_tipe_0": "Benefit (J)",
+    "cell_1_2": "0.5 0.75 1.0",
+    "cell_2_0": "0.5 0.75 1.0",
+    "krit_tipe_1": "Benefit (J)",
+    "cell_0_1": "0.5 0.75 1.0",
+    "krit_nama_2": "C3",
+    "cell_1_0": "0.5 0.75 1.0",
+    "krit_nama_0": "C1",
+    "alt_0": "X1",
+    "alt_2": "X3",
+    "cell_2_2": "0.5 0.75 1.0",
+    "cell_2_1": "0.5 0.75 1.0",
+    "krit_nama_1": "C2",
+    "krit_bobot_0": "0.5 0.75 1.0",
+    "krit_bobot_2": "0.5 0.75 1.0",
+    "cell_0_2": "0.5 0.75 1.0",
+    "cell_1_1": "0.5 0.75 1.0",
+    "cell_0_0": "0.5 0.75 1.0",
+    "alt_1": "X2",
+    "krit_bobot_1": "0.5 0.75 1.0",
+    "krit_tipe_2": "Benefit (J)"
+  }
+}

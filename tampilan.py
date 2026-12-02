@@ -1,6 +1,6 @@
 import streamlit as st
 from storage import save_current_data, reset_semua_data
-from parser import fmt_tfn
+from tfn import fmt_tfn
 
 
 def render_sidebar() -> tuple[int, int]:
